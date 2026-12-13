@@ -1,4 +1,5 @@
 # SEPSim for Windows (Accumulator Architecture)
+<img width="1536" height="915" alt="Screenshot 2026-12-13 152321" src="https://github.com/user-attachments/assets/e7f9e6f1-7e52-442f-ac54-918e43344278" />
 
 A native Windows 10 / 11 (.NET 8 WPF) re-implementation of **SEPSim** (*Simulator for Students' Experimental Processor*, originally from The Open University of Sri Lanka) — no VirtualBox, Windows XP, or ModelSim required.
 
