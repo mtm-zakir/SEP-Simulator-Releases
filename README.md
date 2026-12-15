@@ -15,7 +15,7 @@ Download the latest portable release executable (`SEPSim.exe`):
 
 ## ✨ Key Features
 
-- **Interactive Animated Datapath** (based on `SEPSimBe/Accumulator.jpg`):
+- **Interactive Animated Datapath**
   - **Red** highlight when a register or memory location changes in the current clock cycle.
   - **Amber** highlight for components participating in the current cycle.
   - **Animated orange** data paths showing values moving across the bus and between units.
